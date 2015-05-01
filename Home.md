@@ -34,9 +34,7 @@
 	<li>
 		Select the software you would like to install and click <strong>Install Now</strong> to begin.</li>
 </ul>
-
 ![](https://github.com/thefanclub/mac-after-install/blob/master/images/Mai-02.png)
-
 <ul>
 	<li>
 		Software that has already been installed will be selected as well, if&nbsp;<strong>updates</strong>&nbsp;are available for the newer versions.</li>
@@ -69,7 +67,7 @@
 	<li>
 		When Mac After Install is started it checks for updates to the default software selection list. You can choose not to have the list updated by un-checking Auto Update List in the Software menu. <strong>Software &gt; Auto Update List&nbsp;</strong></li>
 </ul>
-![](https://github.com/thefanclub/mac-after-install/blob/master/images/Mai-12.png" style="text-align: center;)
+![](https://github.com/thefanclub/mac-after-install/blob/master/images/Mai-12.png)
 <h3>
 	&nbsp;</h3>
 <h3>
