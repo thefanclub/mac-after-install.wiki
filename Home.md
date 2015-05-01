@@ -96,8 +96,7 @@
 	<li>
 		To <strong>edit</strong> and <strong>update</strong> the item simply change the relevant item and click <strong>Update</strong></li>
 </ul>
-
-	![](https://github.com/thefanclub/mac-after-install/blob/master/images/Mai-08.png)
+![](https://github.com/thefanclub/mac-after-install/blob/master/images/Mai-08.png)
 <h3>
 	5. Add a new application to the list</h3>
 <ul>
@@ -112,8 +111,7 @@
 	<li>
 		<strong>Version&nbsp;</strong>: This is the version of the version being downloaded. Use format <strong>x.x.x</strong> for version numbers.</li>
 </ul>
-
-	![](https://github.com/thefanclub/mac-after-install/blob/master/images/Mai-09.png)
+![](https://github.com/thefanclub/mac-after-install/blob/master/images/Mai-09.png)
 <h3>
 	6. Remove applications from the list</h3>
 <ul>
