@@ -34,7 +34,9 @@
 	<li>
 		Select the software you would like to install and click <strong>Install Now</strong> to begin.</li>
 </ul>
+
 ![](https://github.com/thefanclub/mac-after-install/blob/master/images/Mai-02.png)
+
 <ul>
 	<li>
 		Software that has already been installed will be selected as well, if&nbsp;<strong>updates</strong>&nbsp;are available for the newer versions.</li>
