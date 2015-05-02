@@ -78,9 +78,9 @@
 	<li>
 		From the application Software menu select Uninstall Software : <strong>Software &gt; Uninstall Software</strong></li>
 	<li>
-		To uninstall individual applications click on the "x" to uninstall the application.</li>
+		To uninstall <strong>individual</strong> applications click on the "x" to uninstall the application.</li>
 <li>
-To uninstall multiple applications select the items you would like to remove and click Uninstall.</li>
+To uninstall <strong>multiple</strong> applications select the items you would like to remove and click Uninstall.</li>
 	<li>
 		Selected items will be marked by a&nbsp;<strong>red</strong>&nbsp;dot.</li>
 </ul>
