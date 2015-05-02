@@ -57,7 +57,7 @@
 ![](https://github.com/thefanclub/mac-after-install/blob/master/images/Mai-03.png)
 <ul>
 	<li>
-		if you would like to create a single compressed <strong>backup DMG</strong> of all the downloaded applications select Create Backup DMG from the Software menu. <strong>Software &gt; Auto Update List</strong>. The backup file will be created in your <strong>Downloads folder</strong> named&nbsp;<strong>Mac-After-Install-YYYY-MM-DD.dmg</strong></li>
+		if you would like to create a single compressed <strong>backup DMG</strong> of all the downloaded applications select Create Backup DMG from the Software menu. <strong>Software &gt; Create Backup DMG</strong>. The backup file will be created in your <strong>Downloads folder</strong> named&nbsp;<strong>Mac-After-Install-YYYY-MM-DD.dmg</strong></li>
 </ul>
 <h3>
 	&nbsp;</h3>
@@ -78,7 +78,9 @@
 	<li>
 		From the application Software menu select Uninstall Software : <strong>Software &gt; Uninstall Software</strong></li>
 	<li>
-		Select the applications you would like to remove and<strong> click Uninstall</strong>.</li>
+		To uninstall individual applications click on the "x" to uninstall the application.</li>
+<li>
+To uninstall multiple applications select the items you would like to remove and click Uninstall.</li>
 	<li>
 		Selected items will be marked by a&nbsp;<strong>red</strong>&nbsp;dot.</li>
 </ul>
