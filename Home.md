@@ -119,8 +119,9 @@ To uninstall <strong>multiple</strong> applications select the items you would l
 <ul>
 	<li>
 		You can remove an application from the list by clicking on the &quot;<strong>-</strong>&quot; Remove button, or from the the application Software menu by selecting Remove from List : <strong>Software &gt; Remove from List</strong></li>
-	<li>
-		To&nbsp;<strong>remove</strong>&nbsp;items simply select the items and click <strong>Remove.</strong></li>
+	<li>To remove individual applications click on the "-" to remove the application from the list.</li>
+<li>
+To remove multiple applications select the items you would like to remove from the list and click Remove.</li>
 </ul>
 ![](https://github.com/thefanclub/mac-after-install/blob/master/images/Mai-10.png)
 <h3>
@@ -129,8 +130,8 @@ To uninstall <strong>multiple</strong> applications select the items you would l
 	<li>
 		You can create and edit custom lists of software and export the list in <strong>.mai </strong>or<strong> .xml&nbsp;</strong>format for sharing with other Mac After Install users.</li>
 	<li>
-		To <strong>import</strong> a list select Import List from the File Menu item : <strong>File &gt; Import List</strong>&nbsp;or <strong>double click </strong>on a<strong> .mai </strong>list<strong> file</strong>&nbsp;to open it with Mac After Install.</li>
+		To <strong>import</strong> a list select Ope from the File Menu : <strong>File &gt; Open</strong>&nbsp;or <strong>double click </strong>on a<strong> .mai </strong>list<strong> file</strong>&nbsp;to open it with Mac After Install.</li>
 	<li>
-		To <strong>export</strong> a list select Export List from the File Menu item :&nbsp;<strong>File &gt; Export List</strong>&nbsp;and select the filename and folder you would like to save the list to.</li>
+		To <strong>save</strong> a list select Save or Save As from the File Menu :&nbsp;<strong>File &gt; Save</strong>&nbsp;and select the filename and folder you would like to save the list to.</li>
 </ul>
 ![](https://github.com/thefanclub/mac-after-install/blob/master/images/Mai-11.png)
