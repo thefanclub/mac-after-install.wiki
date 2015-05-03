@@ -119,9 +119,9 @@ To uninstall <strong>multiple</strong> applications select the items you would l
 <ul>
 	<li>
 		You can remove an application from the list by clicking on the &quot;<strong>-</strong>&quot; Remove button, or from the the application Software menu by selecting Remove from List : <strong>Software &gt; Remove from List</strong></li>
-	<li>To remove individual applications click on the "-" to remove the application from the list.</li>
+	<li>To remove **individual** applications click on the "-" to remove the application from the list.</li>
 <li>
-To remove multiple applications select the items you would like to remove from the list and click Remove.</li>
+To remove **multiple** applications select the items you would like to remove from the list and click Remove.</li>
 </ul>
 ![](https://github.com/thefanclub/mac-after-install/blob/master/images/Mai-10.png)
 <h3>
